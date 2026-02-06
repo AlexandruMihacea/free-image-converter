@@ -1,0 +1,46 @@
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+
+# Medii virtuale
+venv/
+.venv/
+env/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PyInstaller – build și distribuție (generate local)
+build/
+dist/
+*.manifest
+*.spec.bak
+
+# Teste / coverage (dacă le adaugi ulterior)
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE / editor (opțional – poți șterge dacă vrei să le urci)
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Variabile de mediu (dacă folosești .env)
+.env
+.env.local
+*.env
+
+# Loguri
+*.log
+logs/
